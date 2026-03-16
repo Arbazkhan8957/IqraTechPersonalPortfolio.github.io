@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1>MY PORTFOLIO</h1>
+
+      <!-- THREE DOT MENU -->
+      <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+      <nav id="navMenu">
+        <a href="#about" onclick="closeMenu()">ABOUT ME</a>
+        <a href="#projects" onclick="closeMenu()">PROJECTS</a>
+        <a href="#skills" onclick="closeMenu()">SKILLS</a>
+        <a href="#contact" onclick="closeMenu()">CONTACT</a>
+      </nav>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="about-section">
+      <div class="about-wrapper">
+        <div class="about-image">
+          <img
+            src="img/a1.jpg"
+            alt="Profile"
+          />
+        </div>
+
+        <div class="about-text">
+          <h2>About Me</h2>
+
+          <p>
+            I'm a passionate developer with a strong background in front-end
+            development and design. I specialize in creating responsive,
+            user-friendly websites with a focus on clean code and modern design
+            principles.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+      <h2 class="section-title">My Projects</h2>
+
+      <div class="projects-container">
+        <div class="project-card">
+          <img
+            src="img/w1.jpg"
+          />
+
+          <div class="project-content">
+            <h3>Web Development</h3>
+
+            <p>
+              A personal portfolio website highlighting web development projects
+              and skills. This site includes sections for about, services,
+              project showcases, and contact information.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="img/w2.jpg"
+          />
+
+          <div class="project-content">
+            <h3>Italian Cuisine</h3>
+
+            <p>
+              A vibrant and visually appealing website dedicated to Italian
+              cuisine. This project includes a menu showcase, recipe details,
+              customer reviews, and an online reservation system.
+            </p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img
+            src="img/w3.jpg"
+          />
+
+          <div class="project-content">
+            <h3>Ecommerce-Shop</h3>
+
+            <p>
+              A comprehensive e-commerce platform designed for a seamless online
+              shopping experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="title">Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-box">
+          <h3>HTML & CSS</h3>
+          <p>Expert in crafting responsive layouts and beautiful designs.</p>
+        </div>
+
+        <div class="skill-box">
+          <h3>JavaScript</h3>
+          <p>
+            Proficient in creating interactive and dynamic web applications.
+          </p>
+        </div>
+
+        <div class="skill-box">
+          <h3>React</h3>
+          <p>Experienced in building complex user-friendly interfaces.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+      <h2 class="contact-title">Contact Me</h2>
+
+      <form class="contact-form">
+        <label>Name:</label>
+        <input type="text" required />
+
+        <label>Email:</label>
+        <input type="email" required />
+
+        <label>Message:</label>
+
+        <textarea rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>© 2026 <span style="color: red;">Mohammad Arbaz</span>. All rights reserved.</footer>
+
+    <script>
+      function toggleMenu() {
+        document.getElementById("navMenu").classList.toggle("show");
+      }
+
+      function closeMenu() {
+        document.getElementById("navMenu").classList.remove("show");
+      }
+    </script>
+  </body>
+</html>
